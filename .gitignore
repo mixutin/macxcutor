@@ -1,0 +1,17 @@
+build/
+dist/
+*.o
+*.obj
+*.a
+*.dylib
+*.exe
+*-inject
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+sig.log

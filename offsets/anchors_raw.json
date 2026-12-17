@@ -1,0 +1,227 @@
+{
+  "__TEXT.base": "0x100000000",
+  "__TEXT.text": "0x1000021c0",
+  "__TEXT.size": "0x5396594",
+  "anchors": {
+    "luaD_yield_err": [
+      {
+        "string_va": "0x1062bea82",
+        "adrp_va": "0x10249cb00",
+        "func_va": "0x10249caf4",
+        "func_file_off": "0x249caf4"
+      }
+    ],
+    "luaG_concat_err": [
+      {
+        "string_va": "0x1062be8ac",
+        "adrp_va": "0x10249a968",
+        "func_va": "0x10249a938",
+        "func_file_off": "0x249a938"
+      }
+    ],
+    "luaG_arith_err": [
+      {
+        "string_va": "0x1062be8ce",
+        "adrp_va": "0x10249a9e0",
+        "func_va": "0x10249a994",
+        "func_file_off": "0x249a994"
+      }
+    ],
+    "luaG_index_err": [
+      {
+        "string_va": "0x1062be961",
+        "adrp_va": "0x10249ab44",
+        "func_va": "0x10249aac8",
+        "func_file_off": "0x249aac8"
+      }
+    ],
+    "luaG_namecall_err": [
+      {
+        "string_va": "0x1062be9be",
+        "adrp_va": "0x10249abf8",
+        "func_va": "0x10249abdc",
+        "func_file_off": "0x249abdc"
+      }
+    ],
+    "luaG_vector_err": [
+      {
+        "string_va": "0x1062bfcaf",
+        "adrp_va": "0x1024b083c",
+        "func_va": "0x1024b07c4",
+        "func_file_off": "0x24b07c4"
+      }
+    ],
+    "luaD_cstack_overflow": [
+      {
+        "string_va": "0x1061fafed",
+        "adrp_va": "0x1014fbf3c",
+        "func_va": "0x1014fbefc",
+        "func_file_off": "0x14fbefc"
+      },
+      {
+        "string_va": "0x1061fafed",
+        "adrp_va": "0x10249bdb8",
+        "func_va": "0x10249bd8c",
+        "func_file_off": "0x249bd8c"
+      }
+    ],
+    "lua_stack_overflow": [
+      {
+        "string_va": "0x1061f8822",
+        "adrp_va": "0x1014834dc",
+        "func_va": "0x1014832bc",
+        "func_file_off": "0x14832bc"
+      },
+      {
+        "string_va": "0x1061f8822",
+        "adrp_va": "0x10148352c",
+        "func_va": "0x1014832bc",
+        "func_file_off": "0x14832bc"
+      }
+    ],
+    "lua_fn_or_thread": [
+      {
+        "string_va": "0x1061f87a4",
+        "adrp_va": "0x1014834b4",
+        "func_va": "0x1014832bc",
+        "func_file_off": "0x14832bc"
+      },
+      {
+        "string_va": "0x1061f87a4",
+        "adrp_va": "0x101483500",
+        "func_va": "0x1014832bc",
+        "func_file_off": "0x14832bc"
+      }
+    ],
+    "luaB_setfenv_err": [
+      {
+        "string_va": "0x1061f810a",
+        "adrp_va": "0x101477588",
+        "func_va": "0x10147749c",
+        "func_file_off": "0x147749c"
+      },
+      {
+        "string_va": "0x1061f810a",
+        "adrp_va": "0x102492a34",
+        "func_va": "0x102492968",
+        "func_file_off": "0x2492968"
+      }
+    ],
+    "taskscheduler_job_log": [
+      {
+        "string_va": "0x1063070bb",
+        "adrp_va": "0x1029511e4",
+        "func_va": "0x102951180",
+        "func_file_off": "0x2951180"
+      }
+    ],
+    "datamodel_savehelper": [
+      {
+        "string_va": "0x1061e379d",
+        "adrp_va": "0x101289f3c",
+        "func_va": "0x101289f24",
+        "func_file_off": "0x1289f24"
+      }
+    ],
+    "datamodel_loading": [
+      {
+        "string_va": "0x1064885fb",
+        "adrp_va": "0x104aa2218",
+        "func_va": "0x104aa2158",
+        "func_file_off": "0x4aa2158"
+      }
+    ],
+    "launch_plugin_coroutine": [
+      {
+        "string_va": "0x1063b2cc8",
+        "adrp_va": "0x1039ac680",
+        "func_va": "0x1039ac4a4",
+        "func_file_off": "0x39ac4a4"
+      }
+    ],
+    "fflag_loadstring_name": [
+      {
+        "string_va": "0x1061d38ee",
+        "adrp_va": "0x100fd4ec4",
+        "func_va": "0x100fd4df4",
+        "func_file_off": "0xfd4df4"
+      }
+    ],
+    "loadstring_not_avail_rbx": [
+      {
+        "string_va": "0x1061f7f21",
+        "adrp_va": "0x1014764a0",
+        "func_va": "0x101476208",
+        "func_file_off": "0x1476208"
+      }
+    ],
+    "loadstring_not_avail": [
+      {
+        "string_va": "0x1061f7f69",
+        "adrp_va": "0x101476494",
+        "func_va": "0x101476208",
+        "func_file_off": "0x1476208"
+      }
+    ],
+    "loadstring_name": [
+      {
+        "string_va": "0x1061f7f87",
+        "adrp_va": "0x10147635c",
+        "func_va": "0x101476208",
+        "func_file_off": "0x1476208"
+      },
+      {
+        "string_va": "0x1061f7f87",
+        "adrp_va": "0x10147778c",
+        "func_va": "0x101477724",
+        "func_file_off": "0x1477724"
+      }
+    ],
+    "robloxScript_require": [
+      {
+        "string_va": "0x1061f8052",
+        "adrp_va": "0x101476740",
+        "func_va": "0x101476694",
+        "func_file_off": "0x1476694"
+      },
+      {
+        "string_va": "0x1061f8052",
+        "adrp_va": "0x101476a40",
+        "func_va": "0x101476694",
+        "func_file_off": "0x1476694"
+      }
+    ],
+    "robloxScript_loadmodule": [
+      {
+        "string_va": "0x1061fcc7c",
+        "adrp_va": "0x10152aa34",
+        "func_va": "0x10152a910",
+        "func_file_off": "0x152a910"
+      }
+    ],
+    "luau_load_ver_mismatch": [
+      {
+        "string_va": "0x1062bfcd8",
+        "adrp_va": "0x1024b16e8",
+        "func_va": "0x1024b157c",
+        "func_file_off": "0x24b157c"
+      }
+    ],
+    "luau_load_type_mismatch": [
+      {
+        "string_va": "0x1062bfd12",
+        "adrp_va": "0x1024b1638",
+        "func_va": "0x1024b157c",
+        "func_file_off": "0x24b157c"
+      }
+    ],
+    "luau_load_read_beyond": [
+      {
+        "string_va": "0x1062bbbc4",
+        "adrp_va": "0x102444080",
+        "func_va": "0x102443cb4",
+        "func_file_off": "0x2443cb4"
+      }
+    ]
+  }
+}

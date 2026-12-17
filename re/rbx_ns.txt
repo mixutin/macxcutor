@@ -1,0 +1,73 @@
+ << RBX::Ray
+ << RBX::Ray direction %zu/%zu
+ << RBX::Ray origin %zu/%zu
+@56@0:8q16{function<void (RBX::FilePickerStatus, RSL::Vector<RBX::MacPickedItem>)>=(StorageUnion={OutOfLineStorage=^vQQ}{InlineStorage=[24C]}){PointerIntPair<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>, 1U, bool, RSL::PointerLikeTypeTraits<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>>, RSL::PointerIntPairInfo<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>, 1, RSL::PointerLikeTypeTraits<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>>>>=q}}24
+@64@0:8@16B24i28{function<void (RBX::FilePickerStatus, RSL::Vector<RBX::MacPickedItem>)>=(StorageUnion={OutOfLineStorage=^vQQ}{InlineStorage=[24C]}){PointerIntPair<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>, 1U, bool, RSL::PointerLikeTypeTraits<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>>, RSL::PointerIntPairInfo<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>, 1, RSL::PointerLikeTypeTraits<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>>>>=q}}32
+DataModel::saveHelper
+RBX::AssetProvider::AssetProvider
+RBX::FileSystem::canonical
+RBX::FileSystem::canonical(p,b)
+RBX::FileSystem::copy
+RBX::FileSystem::copyFile
+RBX::FileSystem::copyFile failed with unknown exception
+RBX::FileSystem::createDirectories
+RBX::FileSystem::createDirectory
+RBX::FileSystem::createDirectorySymlink
+RBX::FileSystem::createSymlink
+RBX::FileSystem::equivalent
+RBX::FileSystem::exists
+RBX::FileSystem::fileSize
+RBX::FileSystem::fileSize64
+RBX::FileSystem::isDirectory
+RBX::FileSystem::isRegularFile
+RBX::FileSystem::lastWriteTime
+RBX::FileSystem::lastWriteTime(set)
+RBX::FileSystem::permissions
+RBX::FileSystem::remove
+RBX::FileSystem::rename
+RBX::FileSystem::tempDirectoryPath
+RBX::IMessageBus
+RBX::Time::sleep
+RBX::availableSpaceBytes failed
+RBX::json::Writer depth underflow
+RBX::json::Writer stack is not balanced!
+RBX::json::Writer string length overflow: %zu
+RBX::worker_thread
+TaskScheduler::Job: 
+T{optional<RBX::PioneerConfig>=(?=c{PioneerConfig=qi{map<std::string, std::string, std::less<std::string>, std::allocator<std::pair<const std::string, std::string>>>={__tree<std::__value_type<std::string, std::string>, std::__map_value_compare<std::string, std::__value_type<std::string, std::string>, std::less<std::string>>, std::allocator<std::__value_type<std::string, std::string>>>=^v{?={__tree_end_node<std::__tree_node_base<void *> *>=^v}}{?=Q}}}})B},N,V_pioneerConfig
+T{shared_ptr<RBX::MessageBus>=^{MessageBus}^{__shared_weak_count}},N,V_messageBus
+[DFLog::R15Character] DataModel::requestUniverseConfiguration setCanRequestUniverseInfo
+[DFLog::R15Character] DataModel::requestUniverseConfiguration setCanRequestUniverseInfo setting
+[DFLog::R15Character] DataModel::requestUniverseConfiguration universeDataRequested
+[DFLog::R15Character] DataModel::setUniverseId %lld
+[DFLog::R15Character] DataModel::universeConfigurationLoadedError
+[DFLog::R15Character] DataModel::universeConfigurationLoadedError %s
+[DFLog::R15Character] DataModel::universeConfigurationLoadedSuccess
+[DFLog::R15Character] DataModel::universeConfigurationLoadedSuccess %s
+[FLog::CyclicExecutiveThrottling] DataModel::PhysicsStep dt: %f, dtCyclicExecutive: %f, dutyDt: %f
+[FLog::CyclicExecutiveTiming] DataModel::physicsStepped: %4.7f
+[FLog::Output] RBX::FileSystem::copyFile failed with unknown exception
+[FLog::Output] RBX::FileSystem::copyFile failed: {}
+[FLog::Output] RBX::FileSystem::copyFile failed: {} {}
+[FLog::Output] RBX::FileSystem::removeAll failed: {}
+[FLog::Output] RBX::FileSystem::removeAll failed: {} {}
+[FLog::RobloxTelemetry] RBX::Telemetry::onFlagsLoaded() invoked
+pendingBlock.resource->numBatches <= RBX::kMaxFileMeshLODs
+uintmax_t RBX::FileSystem::availableSpaceBytes(const RBX::FileSystem::Path &)
+v32@0:8{shared_ptr<RBX::Cursor>=^{Cursor}^{__shared_weak_count}}16
+v32@0:8{shared_ptr<RBX::MessageBus>=^{MessageBus}^{__shared_weak_count}}16
+v40@0:8@16{shared_ptr<RBX::SessionizedEventIngest>=^{SessionizedEventIngest}^{__shared_weak_count}}24
+v56@0:8r^v16{function<void (bool, RBX::StringView)>=(StorageUnion={OutOfLineStorage=^vQQ}{InlineStorage=[24C]}){PointerIntPair<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>, 1U, bool, RSL::PointerLikeTypeTraits<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>>, RSL::PointerIntPairInfo<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>, 1, RSL::PointerLikeTypeTraits<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>>>>=q}}24
+v64@0:8{optional<RBX::PioneerConfig>=(?=c{PioneerConfig=qi{map<std::string, std::string, std::less<std::string>, std::allocator<std::pair<const std::string, std::string>>>={__tree<std::__value_type<std::string, std::string>, std::__map_value_compare<std::string, std::__value_type<std::string, std::string>, std::less<std::string>>, std::allocator<std::__value_type<std::string, std::string>>>=^v{?={__tree_end_node<std::__tree_node_base<void *> *>=^v}}{?=Q}}}})B}16
+virtual void RBX::AppleMediaPickerImpl::onMediaPickerRequest(std::string, std::string, RSL::function<void (AppleMediaPickerImpl::MediaPickerResponse)>)_block_invoke
+virtual void RBX::AppleMediaPickerImpl::onMediaPickerRequest_DEPRECATED(std::string, RSL::function<void (AppleMediaPickerImpl::MediaPickerResponse)>)_block_invoke
+{function<void (RBX::FilePickerStatus, RSL::Vector<RBX::MacPickedItem>)>="storageUnion"(StorageUnion="outOfLineStorage"{OutOfLineStorage="storagePtr"^v"size"Q"alignment"Q}"inlineStorage"{InlineStorage="bytes"[24C]})"vtableAndInlineFlag"{PointerIntPair<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>, 1U, bool, RSL::PointerLikeTypeTraits<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>>, RSL::PointerIntPairInfo<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>, 1, RSL::PointerLikeTypeTraits<RSL::PointerUnion<const RSL::Detail::TrivialVTable *, const RSL::Detail::NonTrivialVTable *>>>>="Value"q}}
+{map<NSString *, std::shared_ptr<RBX::MLR::Tensor>, CompareNSString, std::allocator<std::pair<NSString *const, std::shared_ptr<RBX::MLR::Tensor>>>>="__tree_"{__tree<std::__value_type<NSString *, std::shared_ptr<RBX::MLR::Tensor>>, std::__map_value_compare<NSString *, std::__value_type<NSString *, std::shared_ptr<RBX::MLR::Tensor>>, CompareNSString>, std::allocator<std::__value_type<NSString *, std::shared_ptr<RBX::MLR::Tensor>>>>="__begin_node_"^v""{?="__end_node_"{__tree_end_node<std::__tree_node_base<void *> *>="__left_"^v}}""{?="__size_"Q}}}
+{optional<RBX::PioneerConfig>=""(?="__null_state_"c"__val_"{PioneerConfig="placeId"q"source"i"appName"{map<std::string, std::string, std::less<std::string>, std::allocator<std::pair<const std::string, std::string>>>="__tree_"{__tree<std::__value_type<std::string, std::string>, std::__map_value_compare<std::string, std::__value_type<std::string, std::string>, std::less<std::string>>, std::allocator<std::__value_type<std::string, std::string>>>="__begin_node_"^v""{?="__end_node_"{__tree_end_node<std::__tree_node_base<void *> *>="__left_"^v}}""{?="__size_"Q}}}})"__engaged_"B}
+{optional<RBX::PioneerConfig>=(?=c{PioneerConfig=qi{map<std::string, std::string, std::less<std::string>, std::allocator<std::pair<const std::string, std::string>>>={__tree<std::__value_type<std::string, std::string>, std::__map_value_compare<std::string, std::__value_type<std::string, std::string>, std::less<std::string>>, std::allocator<std::__value_type<std::string, std::string>>>=^v{?={__tree_end_node<std::__tree_node_base<void *> *>=^v}}{?=Q}}}})B}16@0:8
+{shared_ptr<RBX::DesktopExternalIdentity>="__ptr_"^{DesktopExternalIdentity}"__cntrl_"^{__shared_weak_count}}
+{shared_ptr<RBX::MacFilePicker>="__ptr_"^{MacFilePicker}"__cntrl_"^{__shared_weak_count}}
+{shared_ptr<RBX::MenuBarController>="__ptr_"^{MenuBarController}"__cntrl_"^{__shared_weak_count}}
+{shared_ptr<RBX::MessageBus>="__ptr_"^{MessageBus}"__cntrl_"^{__shared_weak_count}}
+{shared_ptr<RBX::MessageBus>=^{MessageBus}^{__shared_weak_count}}16@0:8
+{shared_ptr<RBX::WebViewImpl>="__ptr_"^{WebViewImpl}"__cntrl_"^{__shared_weak_count}}

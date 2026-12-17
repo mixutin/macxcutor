@@ -1,0 +1,104 @@
+#base: interleaved coroutine calls
+'setfenv' cannot change environment of given object
+(ypcall(function() 
+9 N6google8protobuf8internal27UnknownFieldSetFieldSkipperE
+AnimationTrackStopCalledFromAnimateCount
+AnimationTrackStopCalledNotFromAnimateCount
+BatchManager::httpCallback(cb)
+Debug.*
+Debug.cpp
+FALLBACK_GETGLOBAL
+FASTPCALL %s L%d
+GETGLOBAL R%d K%d [
+GetGlobalDataStore
+GetGlobalUserId
+GetGlobals
+HttpRbxApiService::isHttpCallAllowedToUrl HttpRbxApiService is not initialized.
+INVOKE_FASTPCALL
+LoadString
+LoadStringEnabled
+LuauHeapMemoryReport::processCoroutineBody
+LuauUniqueReferenceReportProcess::processCoroutineBody
+MarketPlaceService::PerformSubscriptionPurchaseV3Async failed with empty nativeProviderPurchasePayloadString field
+MaxAwardPointsHttpCallsPerMinute
+ModStudioBlockAllHttpCallsEnabled
+ModuleScript cannot resume non-suspended awaiting coroutine
+N3RBX7Calling27HttpCallingLegServiceClientE
+N4webm12SkipCallbackE
+NSt3__120__shared_ptr_emplaceIN3RBX7Calling27HttpCallingLegServiceClientENS_9allocatorIS3_EEEE
+Player:GetGlobalUserId() is not yet enabled.
+SetField
+SignalRCoreHubConnectionStopCalledCount_OSX
+StudioStopCallbackTweak
+Tasks: Promise StopCallback called on stopped state
+Unable to get datamodel in new grid AssetContentMapCallback.
+WebRTCConnection::SetupCallingConnection
+ZN3RSL6Detail5Arena14getGlobalArenaEvE6Global
+[DFLog::SubscriptionPurchase] performSubscriptionPurchaseV3Async failure: productId={}, error=empty nativeProviderPurchasePayloadString
+[FLog::CallRuntimeAdapter] tryBringUpCallDm: Call DM up.
+[FLog::CallRuntimeAdapter] tryBringUpCallDm: the Call DM did not come up; waiting for the next action.
+[FLog::CallingLegClient] HttpCallingLegServiceClient - acceptCallLeg - POST accept-call for call '{}'.
+[FLog::CallingLegClient] HttpCallingLegServiceClient - createCall - POST create-call (participantIds={}, chatChannelId='{}', callCorrelationId='{}').
+[FLog::CallingLegClient] HttpCallingLegServiceClient - endIncomingCallLeg - POST end-incoming-call-leg for call '{}' leg '{}'.
+[FLog::CallingLegClient] HttpCallingLegServiceClient - endOutgoingCallLegs - POST end-outgoing-call-legs for call '{}' ({} leg(s)).
+[FLog::CallingLegClient] HttpCallingLegServiceClient - getCall - GET get-call for call '{}'.
+[FLog::PluginLoadingEnhanced] Plugin '{}' script '{}' being passed to launchPluginCoroutineFromSource
+[FLog::TelemetryBatchManager] BatchManager::httpCallback - returning early due to shutdown in progress
+[FLog::TelemetryBatchManager] BatchManager::httpCallback called with err: {} ({}), status code: {}
+[FLog::VoiceChatLogs] ConnectOperation SetupCallingConnection failed: {}
+[FLog::VoiceChatLogs] WebRTCConnection::SetupCallingConnection() a calling peer connection already exists
+[FLog::VoiceChatLogs] WebRTCConnection::SetupCallingConnection() could not load the calling DTLS certificate
+[FLog::VoiceChatLogs] WebRTCConnection::SetupCallingConnection() failed to create peer connection: {}
+[FLog::VoiceChatLogs] WebRTCConnection::SetupCallingConnection() no DTLS identity supplied
+[FLog::VoiceChatLogs] WebRTCConnection::SetupCallingConnection() no turn servers provided
+[FLog::VoiceChatLogs] WebRTCConnection::SetupCallingConnection() peer connection factory is not initialized
+[FLog::VoiceChatLogs] WebRTCConnection::SetupCallingConnection() {}
+[FLog::VoiceChatLogs] WebRTCConnection::setupCallingSignalingDataChannel() FInt::CallingSignalingDataChannelId {} is outside the SCTP stream id range [0, 1023]
+[FLog::VoiceChatLogs] WebRTCConnection::setupCallingSignalingDataChannel() failed to create data channel on id {}: {}
+[FLog::VoiceChatLogs] WebRTCConnection::setupCallingSignalingDataChannel() no calling peer connection
+[FLog::VoiceChatLogs] WebRTCConnectionHost::SetupCallingConnection() a calling peer connection already exists
+[FLog::VoiceChatLogs] WebRTCConnectionHost::SetupCallingConnection() no DTLS identity supplied
+[FLog::VoiceChatLogs] WebRTCConnectionHost::SetupCallingConnection() no turn servers provided
+[FLog::VoiceChatLogs] WebRTCConnectionHost::SetupCallingConnection() peer connection factory is not initialized
+[FLog::VoiceChatLogs] WebRTCConnectionHost::SetupCallingConnection() the session rejected the setup: {}
+[FLog::VoiceChatLogs] WebRTCConnectionHost::setupCallingSignalingDataChannel() FInt::CallingSignalingDataChannelId {} is outside the SCTP stream id range [0, 1023]
+[FLog::VoiceChatLogs] WebRTCConnectionHost::setupCallingSignalingDataChannel() failed to create the data channel on id {}
+[FLog::VoiceChatLogs] WebRTCConnecton::SetupCallingConnection() could not derive the DTLS fingerprint
+cannot %s non-suspended coroutine with arguments
+cannot close %s coroutine
+cannot register a finalizer on dead coroutine
+cannot resume %s coroutine
+cannot resume coroutine paused by the debugger
+cannot resume dead coroutine
+cannot resume non-suspended coroutine
+cannot run finalizers from a wrapped coroutine
+cannot {} non-suspended coroutine with arguments
+coroutine
+coroutine has no pending finalizers
+debug.dumpheap is not enabled.
+debug.dumprefs is not enabled.
+debug.loadmodule is not enabled.
+debug.profileEnd() - No active profile annotation. At: %s
+debug.profilebegin(string) parameter must be string, got an unexpected type. Not opening profile block.
+debug.tracerefs is not enabled.
+detachNewThreadSelector:toTarget:withObject:
+fireBindToRenderStepCallbacks
+getGlobalCursorPosition
+getGlobalMousePosFromCurrentMousePosition
+getGlobalPointFromPointInView:point:
+getfenv
+glBindBufferRange(GL_UNIFORM_BUFFER, slot, view.handle, view.offset, device->getGlobalUBO().alignedBufferPaddingSize)
+loadString
+loadstring
+loadstring() is not available
+loadstring() is not available in RobloxScript context.
+loadstring_count
+nativeProviderPurchasePayloadString
+pcall
+prof/Render/fireBindToRenderStepCallbacks
+rawget
+rawset
+setFieldEditor:
+setfenv
+xpcall
+ypcall

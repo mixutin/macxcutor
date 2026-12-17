@@ -1,0 +1,67 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-14
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          sw_vers
+          clang --version
+          codesign --version
+
+      - name: Build dylib + loader
+        run: |
+          chmod +x build.sh scripts/sign-roblox.sh
+          ./build.sh
+
+      - name: Verify artifacts
+        run: |
+          file build/macxcutor.dylib
+          file build/macxcutor-inject
+          codesign -dv build/macxcutor.dylib 2>&1 | tee -a sig.log
+          codesign -dv build/macxcutor-inject 2>&1 | tee -a sig.log
+          shasum -a 256 build/macxcutor.dylib build/macxcutor-inject
+
+      - name: Package
+        run: |
+          mkdir -p dist
+          cp build/macxcutor.dylib dist/
+          cp build/macxcutor-inject dist/
+          cp scripts/sign-roblox.sh dist/
+          cp scripts/dylib.entitlements dist/
+          cp README.md dist/ 2>/dev/null || true
+          cp offsets/0.750.0.7502041.json dist/
+          (cd dist && shasum -a 256 * > SHA256SUMS)
+          tar czf macxcutor-macos-arm64.tar.gz -C dist .
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: macxcutor-macos-arm64
+          path: |
+            build/macxcutor.dylib
+            build/macxcutor-inject
+            dist/SHA256SUMS
+          if-no-files-found: error
+
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            macxcutor-macos-arm64.tar.gz
+            dist/SHA256SUMS
+          generate_release_notes: true

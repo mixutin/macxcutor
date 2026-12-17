@@ -1,0 +1,11 @@
+Attempt to index nil with '%s' in expression '%s'
+[FLog::Error] [TrackerStatusTelemetryData::updateCurrentState] Attempt to index out of bounds state.
+attempt to call missing method '%s' of %s
+attempt to compare %s %s %s
+attempt to concatenate %s with %s
+attempt to index %s with %s
+attempt to index %s with '%s'
+attempt to index vector with '%s'
+attempt to perform arithmetic (%s) on %s
+attempt to perform arithmetic (%s) on %s and %s
+attempt to yield across metamethod/C-call boundary
