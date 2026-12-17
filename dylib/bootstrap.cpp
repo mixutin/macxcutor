@@ -80,9 +80,19 @@ static void* bootstrap_thread(void*) {
     *ff = 1;
     macxcutor_log("[boot] FFlagLoadStringEnabled forced -> %u", (unsigned)*ff);
 
-    if (!install_scheduler_hook()) {
-        macxcutor_log("[boot] scheduler hook install failed");
-        return nullptr;
+    // v1.1: scheduler hook disabled.
+    // The hook's naked bridge doesn't preserve x8 (indirect-result register)
+    // that TaskScheduler::stepJob uses for its C++ return. Installing it
+    // crashes Roblox on first job step. Needs a naked asm bridge that
+    // saves/restores x0-x18, q0-q7, and critically x8, before/after the C
+    // callback. Attach notification works without it, so ship v1 that way.
+    if (getenv("MACXCUTOR_ENABLE_HOOK")) {
+        if (!install_scheduler_hook()) {
+            macxcutor_log("[boot] scheduler hook install failed");
+            return nullptr;
+        }
+    } else {
+        macxcutor_log("[boot] scheduler hook disabled (set MACXCUTOR_ENABLE_HOOK=1 to opt in)");
     }
 
     if (!ipc_start()) {

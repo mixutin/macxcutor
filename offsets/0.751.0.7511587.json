@@ -1,0 +1,65 @@
+{
+  "build": "0.750.0.7502041",
+  "arch": "arm64",
+  "sha256": "8f4de8a135a1e41beb5ad748d6770864e04e459093370b49e24820d28882cc21",
+  "text_base": "0x100000000",
+  "text_text_section": "0x1000021c0",
+  "text_text_size":    "0x5396594",
+
+  "functions": {
+    "luaG_runerror":      "0x1024b7eac",
+    "luaG_concaterror":   "0x1024b7f58",
+    "luaG_aritherror":    "0x1024b7fb4",
+    "luaG_indexerror":    "0x1024b80e8",
+    "luaG_namecallerror": "0x1024b81fc",
+    "luaG_vectorerror":   "0x1024ce314",
+    "luaD_yield":         "0x1024ba160",
+    "luaD_cstackoverflow":"0x1024b9490",
+    "luaB_setfenv":       "0x1024afeb0",
+
+    "luaL_checktype":     "0x1024ae3b4",
+    "lua_pushvalue":      "0x1024aafbc",
+    "lua_isnumber":       "0x1024a9168",
+    "lua_tonumberx":      "0x1024a9544",
+    "lua_tothread":       "0x1024aa7fc",
+    "lua_iscfunction":    "0x1024a9070",
+    "lua_setfenv":        "0x1024ab8b0",
+
+    "taskscheduler_step": "0x1029616f4",
+    "datamodel_savehelper":"0x101288eb4",
+    "datamodel_loadasync":"0x104a7417c",
+    "launch_plugin_coroutine":"0x1039565c8",
+
+    "rbx_loadstring":     "0x1014779b8",
+    "getscript_from_L":   "0x1014e5af8",
+    "rbx_require":        "0x101477e30",
+    "rbx_loadmodule":     "0x1015270d8"
+  },
+
+  "data": {
+    "fflag_loadstring_byte": "0x106dc9378",
+    "typeinfo_scriptcontext":"0x10679f1f0",
+    "typeinfo_scriptcontext_name":"0x105ae8cbe"
+  },
+
+  "struct_offsets": {
+    "TaskScheduler.jobs_begin": 208,
+    "TaskScheduler.jobs_end":   216,
+    "ScriptContext.allowLoadString_byte": 176,
+    "lua_State.status": 3,
+    "lua_State.callinfo_top": 120,
+    "lua_State.callinfo_max": 122,
+    "lua_State.extraspace_script_chain": [24, 40]
+  },
+
+  "aob": {
+    "taskscheduler_step":
+      "FF 68 06 D1 E9 23 13 6D FB 6B 14 A9 FA 67 15 A9 F8 5F 16 A9 F6 57 17 A9",
+    "rbx_loadstring":
+      "FF 68 06 D1 FC 6F 16 A9 F6 5B 17 A9 F4 4F 18 A9 FD 7B 19 A9 FD 03 19 91",
+    "getscript_from_L":
+      "FD 7B BF A9 FD 03 00 91 ?? ?? ?? 94 08 0C 40 F9 00 15 40 F9 FD 7B C1 A8 C0 03 5F D6",
+    "luaG_runerror_prologue":
+      "?? ?? 00 D1 FD 7B 01 A9 FD 43 00 91"
+  }
+}

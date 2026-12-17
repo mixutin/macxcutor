@@ -48,7 +48,7 @@ struct LuauFns {
 };
 
 struct Offsets {
-    uint64_t taskscheduler_step   = 0x1029616f4ull;
+    uint64_t taskscheduler_step   = 0x102951180ull;  // 0.751.0.7511587
     uint64_t rbx_loadstring       = 0x1014779b8ull;
     uint64_t getscript_from_L     = 0x1014e5af8ull;
     uint64_t fflag_loadstring_byte= 0x106dc9378ull;
